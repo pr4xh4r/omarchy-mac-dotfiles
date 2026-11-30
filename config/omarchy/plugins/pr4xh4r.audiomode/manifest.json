@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pr4xh4r.audiomode",
+  "name": "Audio Mode",
+  "version": "1.0.0",
+  "author": "pr4xh4r",
+  "description": "Click to cycle: Off → Marshall → Dolby Atmos audio preset",
+  "kinds": [
+    "bar-indicator"
+  ],
+  "entryPoints": {
+    "barIndicator": "AudioMode.qml"
+  },
+  "barIndicator": {
+    "displayName": "Audio Mode",
+    "description": "Click to cycle audio presets",
+    "category": "Audio"
+  }
+}

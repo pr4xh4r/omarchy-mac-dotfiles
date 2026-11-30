@@ -1,0 +1,3 @@
+-- Extra autostart processes.
+-- The macOS-style dock (pr4xh4r.dock) now runs natively inside omarchy-shell,
+-- so nwg-dock-hyprland does not need to run as a separate process.

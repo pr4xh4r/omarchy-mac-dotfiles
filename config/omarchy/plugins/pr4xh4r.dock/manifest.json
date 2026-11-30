@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "pr4xh4r.dock",
+  "name": "MacTahoe Dock",
+  "version": "1.0.0",
+  "author": "pr4xh4r",
+  "description": "Lightweight macOS-style Liquid Glass dock with cosine magnification and launch bounce",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Dock.qml"
+  }
+}

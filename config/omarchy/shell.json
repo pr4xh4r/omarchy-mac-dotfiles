@@ -1,0 +1,71 @@
+{
+  "bar": {
+    "centerAnchor": "",
+    "layout": {
+      "center": [
+        {
+          "id": "omarchy.indicators"
+        },
+        {
+          "id": "omarchy.system-update"
+        }
+      ],
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "id": "omarchy.active-window",
+          "maxWidth": 280
+        },
+        {
+          "id": "pr4xh4r.workspaces"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.media"
+        },
+        {
+          "id": "omarchy.tray"
+        },
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "id": "pr4xh4r.monitor"
+        },
+        {
+          "id": "pr4xh4r.audio"
+        },
+        {
+          "id": "pr4xh4r.bluetooth"
+        },
+        {
+          "id": "pr4xh4r.power"
+        },
+        {
+          "id": "pr4xh4r.network"
+        },
+        {
+          "format": "ddd d MMM  HH:mm",
+          "formatAlt": "dddd d MMMM yyyy  HH:mm:ss",
+          "id": "omarchy.clock",
+          "verticalFormat": "HH\n—\nmm"
+        }
+      ]
+    },
+    "position": "top",
+    "transparent": true
+  },
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
+  },
+  "plugins": [
+    {
+      "id": "pr4xh4r.dock"
+    }
+  ],
+  "version": 1
+}
