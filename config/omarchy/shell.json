@@ -10,6 +10,8 @@
           "id": "omarchy.system-update"
         }
       ],
+      "centerBegin": [],
+      "centerEnd": [],
       "left": [
         {
           "id": "omarchy.menu"
@@ -24,13 +26,38 @@
       ],
       "right": [
         {
-          "id": "omarchy.media"
-        },
-        {
           "id": "omarchy.tray"
         },
         {
+          "id": "omarchy.media"
+        },
+        {
           "id": "omarchy.agents"
+        },
+        {
+          "id": "omarchy.elsewhen",
+          "cities": [
+            {
+              "name": "Calcutta",
+              "zone": "Asia/Calcutta"
+            },
+            {
+              "name": "Tokyo",
+              "zone": "Asia/Tokyo"
+            },
+            {
+              "name": "Los Angeles",
+              "zone": "America/Los_Angeles"
+            },
+            {
+              "name": "New York",
+              "zone": "America/New_York"
+            },
+            {
+              "name": "London",
+              "zone": "Europe/London"
+            }
+          ]
         },
         {
           "id": "pr4xh4r.monitor"
@@ -39,13 +66,13 @@
           "id": "pr4xh4r.audio"
         },
         {
-          "id": "pr4xh4r.bluetooth"
+          "id": "omarchy.bluetooth"
         },
         {
           "id": "pr4xh4r.power"
         },
         {
-          "id": "pr4xh4r.network"
+          "id": "omarchy.network"
         },
         {
           "format": "ddd d MMM  HH:mm",
@@ -53,10 +80,11 @@
           "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
         }
-      ]
+      ],
+      "tray": []
     },
     "position": "top",
-    "transparent": true
+    "transparent": false
   },
   "idle": {
     "lock": 300,

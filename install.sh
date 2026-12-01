@@ -48,6 +48,7 @@ done
 
 echo "==> Installing Omarchy shell config, plugins, Mac theme & dock pins"
 mkdir -p "$HOME/.config/omarchy/plugins" "$HOME/.config/omarchy/themes" "$HOME/.cache"
+rm -rf "$HOME/.config/omarchy/plugins/pr4xh4r.bluetooth" "$HOME/.config/omarchy/plugins/pr4xh4r.network"
 cp -a "$REPO_DIR/config/omarchy/shell.json" "$HOME/.config/omarchy/shell.json"
 cp -a "$REPO_DIR/config/omarchy/dock-pinned" "$HOME/.cache/nwg-dock-pinned"
 cp -a "$REPO_DIR/config/omarchy/themes/mac" "$HOME/.config/omarchy/themes/"
