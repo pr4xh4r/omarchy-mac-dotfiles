@@ -28,7 +28,7 @@ BACKUP_DIR="$HOME/.config/omarchy-mac-backup-$(date +%Y%m%d-%H%M%S)"
 mkdir -p "$BACKUP_DIR"
 
 echo "==> Backing up existing configs to $BACKUP_DIR"
-for rel in hypr omarchy/shell.json fontconfig gtk-3.0/settings.ini gtk-4.0/settings.ini foot/foot.ini; do
+for rel in hypr omarchy/shell.json omarchy/shell.toml fontconfig gtk-3.0/settings.ini gtk-4.0/settings.ini foot/foot.ini; do
   if [[ -e "$HOME/.config/$rel" ]]; then
     mkdir -p "$BACKUP_DIR/$(dirname "$rel")"
     cp -a "$HOME/.config/$rel" "$BACKUP_DIR/$rel"
@@ -50,6 +50,7 @@ echo "==> Installing Omarchy shell config, plugins, Mac theme & dock pins"
 mkdir -p "$HOME/.config/omarchy/plugins" "$HOME/.config/omarchy/themes" "$HOME/.cache"
 rm -rf "$HOME/.config/omarchy/plugins/pr4xh4r.bluetooth" "$HOME/.config/omarchy/plugins/pr4xh4r.network"
 cp -a "$REPO_DIR/config/omarchy/shell.json" "$HOME/.config/omarchy/shell.json"
+cp -a "$REPO_DIR/config/omarchy/shell.toml" "$HOME/.config/omarchy/shell.toml"
 cp -a "$REPO_DIR/config/omarchy/dock-pinned" "$HOME/.cache/nwg-dock-pinned"
 cp -a "$REPO_DIR/config/omarchy/themes/mac" "$HOME/.config/omarchy/themes/"
 for p in "$REPO_DIR"/config/omarchy/plugins/*; do

@@ -41,6 +41,7 @@ hl.config({
       vibrancy_darkness = 0.05,
       new_optimizations = true,
       xray              = false,
+      popups            = true,
     },
   },
 
@@ -69,8 +70,13 @@ o.window("afx", {
   center = true,
 })
 
--- Layer rules: real frosted glass blur on bar, dock, menus & notifications
+-- Layer rules: real frosted glass blur on bar, dock, navbar sheets, menus & notifications
 hl.layer_rule({ match = { namespace = "pr4xh4r-dock" }, blur = true, ignore_alpha = 0.15, no_anim = true, animation = "none" })
 hl.layer_rule({ match = { namespace = "omarchy-bar" }, blur = true, ignore_alpha = 0.10, no_anim = true, animation = "none" })
-hl.layer_rule({ match = { namespace = "omarchy-menu" }, blur = true, ignore_alpha = 0.15, no_anim = true, animation = "none" })
+hl.layer_rule({ match = { namespace = "^(omarchy-keyboard-panel|omarchy-menu|omarchy-osd|omarchy-polkit|omarchy-reminders|omarchy-clipboard|omarchy-emojis|omarchy-image-selector|omarchy-network-qr)$" }, blur = true, ignore_alpha = 0.15, no_anim = true, animation = "none" })
 hl.layer_rule({ match = { namespace = "omarchy-notifications" }, blur = true, ignore_alpha = 0.15 })
+
+-- Opt another application in to Omarchy's standard transparency.
+-- Find its class with: hyprctl clients
+-- o.transparent_window("my-app")
+-- o.transparent_window("my-app", "0.9 0.85") -- Custom active/inactive opacity.

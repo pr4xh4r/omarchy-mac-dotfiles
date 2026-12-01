@@ -11,7 +11,7 @@ Fast, lightweight macOS-inspired desktop setup for **Omarchy (Arch + Hyprland + 
 - Live active window/task title (`omarchy.active-window`)
 - Sleek macOS-style **capsule & dot workspace indicators** (`pr4xh4r.workspaces`)
 - macOS-style **horizontal battery icons** (`pr4xh4r.power`), Display sun glyph & brightness (`pr4xh4r.monitor`), Audio + EQ panel (`pr4xh4r.audio`), first-party Wi-Fi (`omarchy.network`), Bluetooth (`omarchy.bluetooth`), World Clock (`omarchy.elsewhen`), and far-right Clock (`omarchy.clock`)
-- Frosted translucent **Liquid Glass** bar & popups via `themes/mac/shell.toml`
+- Frosted translucent **Liquid Glass** bar & dropdown sheets across any theme via `config/omarchy/shell.toml` and `themes/mac/shell.toml`
 
 ### Native Quickshell Bottom Dock (`pr4xh4r.dock`)
 Runs directly inside `omarchy-shell` (replacing separate `nwg-dock-hyprland` to save ~63 MB RAM):

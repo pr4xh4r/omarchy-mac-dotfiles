@@ -1,5 +1,6 @@
 {
   "bar": {
+    "background": "opaque",
     "centerAnchor": "",
     "layout": {
       "center": [
@@ -35,7 +36,6 @@
           "id": "omarchy.agents"
         },
         {
-          "id": "omarchy.elsewhen",
           "cities": [
             {
               "name": "Calcutta",
@@ -57,7 +57,8 @@
               "name": "London",
               "zone": "Europe/London"
             }
-          ]
+          ],
+          "id": "omarchy.elsewhen"
         },
         {
           "id": "pr4xh4r.monitor"
@@ -69,7 +70,8 @@
           "id": "omarchy.bluetooth"
         },
         {
-          "id": "pr4xh4r.power"
+          "id": "pr4xh4r.power",
+          "showPercentage": true
         },
         {
           "id": "omarchy.network"
@@ -83,8 +85,7 @@
       ],
       "tray": []
     },
-    "position": "top",
-    "transparent": false
+    "position": "top"
   },
   "idle": {
     "lock": 300,

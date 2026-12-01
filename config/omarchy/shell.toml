@@ -1,0 +1,69 @@
+# Machine-level macOS Tahoe Liquid Glass overrides (layered on top of ANY Omarchy theme)
+# Sets translucency and glass borders without overriding your active theme's base colors.
+
+[bar]
+background-alpha = 0.44
+
+[controls]
+normal-fill-alpha         = 0.08
+normal-border-width       = 1
+normal-border-alpha       = 0.16
+hover-cursor-fill-alpha   = 0.16
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.28
+focus-fill-alpha          = 0.16
+focus-border-width        = 1
+focus-border-alpha        = 0.28
+selected-fill-alpha       = 0.26
+selected-border-width     = 0
+selected-border-alpha     = 0.35
+pressed-fill-alpha        = 0.32
+selection-fill-alpha      = 0.35
+
+[popups]
+background-alpha = 0.68
+border           = "#ffffff"
+border-alpha     = 0.22
+border-width     = 1
+
+[tooltip]
+background-alpha = 0.85
+border           = "#ffffff"
+border-alpha     = 0.20
+
+[notifications]
+background-alpha = 0.74
+border           = "#ffffff"
+border-alpha     = 0.22
+border-width     = 1
+
+[launcher]
+background-alpha          = 0.76
+border                    = "#ffffff"
+border-alpha              = 0.24
+scrim                     = "#000000"
+scrim-alpha               = 0.35
+selected-background-alpha = 0.14
+selected-border           = "#ffffff"
+selected-border-alpha     = 0.25
+
+[menu]
+background-alpha          = 0.76
+border                    = "#ffffff"
+border-alpha              = 0.24
+scrim                     = "#000000"
+scrim-alpha               = 0.35
+selected-background-alpha = 0.14
+selected-border           = "#ffffff"
+selected-border-alpha     = 0.25
+
+[polkit]
+background-alpha = 0.78
+border           = "#ffffff"
+border-alpha     = 0.24
+scrim            = "#000000"
+scrim-alpha      = 0.40
+
+[lock]
+background-alpha = 0.72
+border-alpha     = 0.35
